@@ -366,7 +366,6 @@ Scrolling too much? Check out [Ionic Collection](http://thompsonemerson.github.i
 - [Spotify Mobile UI with Ionic](http://spotifyclone.cfapps.io) by @mattrothenberg `new`
 - [Twitter Mobile UI with @Ionicframework](http://codepen.io/mattrothenberg/pen/ZGjwjP) by @mattrothenberg `new`
 - [Ionic: Master Detail Pattern](http://mcgivery.com/ionic-master-detail-pattern) by @andrewmcgivery
-- [Creating a Feed in Ionic](http://mcgivery.com/creating-feed-ionic) by @andrewmcgivery
 - [Making Tinder-Style Swipe Cards With Ionic Framework](https://www.thepolyglotdeveloper.com/2015/01/making-tinder-style-swipe-cards-ionic-framework) by @nraboy
 - [Swipeable Cards with the Ionic Framework](http://devdactic.com/swipeable-cards-ionic) by @schlimmson
 - [Create A Complex Calculator App Using Ionic Framework](https://www.thepolyglotdeveloper.com/2015/04/create-a-complex-calculator-app-using-ionic-framework) by @nraboy
@@ -396,6 +395,7 @@ Scrolling too much? Check out [Ionic Collection](http://thompsonemerson.github.i
 
 ##### Twitter
 - [How To Easily Use The Twitter REST Api With AngularJS](http://devdactic.com/twitter-rest-api-angularjs) by @schlimmson
+- [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 ##### Upload Files
 - [Ionic Framework : Simple File Upload with Associated Object Kinvey & Angularjs](http://www.clearlyinnovative.com/simple-file-upload-kinvey-angularjs-ionic-framework-2) by @C_Innovative
